@@ -1117,7 +1117,7 @@ image_id,filename,original_index,gender,color,material,sleeve,pattern,neckline,s
 1115,image_01115.jpg,12545,Female,Blue Red,,Sleeveless,Hearts,Round Neck,Pleated,Casual Dresses,102466
 1116,image_01116.jpg,12577,Female,Red,,Strapless,Ruched,Sweetheart Neckline,Bodycon,Party Dresses,102508
 1117,image_01117.jpg,12593,Female,Green,Polyester,Sleeveless,Camouflage,Round Neck,Bodycon,Jumpsuits Overalls & Rompers,102528
-1118,image_01118.jpg,12594,Female,Red White,Lace,Strapless,Floral,Sweetheart Neckline,Pleated,Wedding Dresses,102529
+1118,image_01118.jpg,12594,Female,Red,Lace,Strapless,Floral,Sweetheart Neckline,Pleated,Wedding Dresses,102529
 1119,image_01119.jpg,12610,Female,Green Pink White,Nylon,Sleeveless,Mesh,Racerback,,Sports Bras,102547
 1120,image_01120.jpg,12612,Female,Black,Chiffon,Sleeveless,Polka Dot Ruffles,Round Neck,Asymmetric,Dresses,102549
 1121,image_01121.jpg,12626,Female,Black White,Faux Fur,Long Sleeved,Quilted,,Furry,Capes & Capelets,102563
@@ -1550,7 +1550,7 @@ image_id,filename,original_index,gender,color,material,sleeve,pattern,neckline,s
 1548,image_01548.jpg,17328,Female,Pink,Tulle,Sleeveless,Sequins,Sweetheart Neckline,Beaded,Prom Dresses,108377
 1549,image_01549.jpg,17336,Female,Black Red,,Sleeveless,Ruched,Round Neck,Pleated,Party Dresses,108384
 1550,image_01550.jpg,17421,Female,Blue,,Long Sleeved,Polka Dot,Round Neck,Pleated,Skirts,108498
-1551,image_01551.jpg,17436,Female,Red White,Silk,Strapless,Ruched,Sweetheart Neckline,Asymmetric,Wedding Dresses,108514
+1551,image_01551.jpg,17436,Female,Red,Silk,Strapless,Ruched,Sweetheart Neckline,Asymmetric,Wedding Dresses,108514
 1552,image_01552.jpg,17438,Male,Green,Fleece,Long Sleeved,Camouflage,,,Jackets,108517
 1553,image_01553.jpg,17454,Neutral,Black Blue Gold Gray Pink Red Silver,Velvet,Strapless,Ruched Ruffles,Off The Shoulder,Bodycon,Dresses,108536
 1554,image_01554.jpg,17466,Female,Red,Lace Nylon,Short Sleeves,Floral,Racerback,Pleated,Dresses,108550

@@ -1,0 +1,11 @@
+# clip==0.2.0
+langchain==0.3.27
+httpx==0.28.1
+langchain-openai==0.3.281
+torchvision==0.22.1
+pandas==2.3.1
+openpyxl==3.1.5
+kneed==0.8.5
+natsort==8.4.0
+asyncio==4.0.0
+pycocotools=2.0.10

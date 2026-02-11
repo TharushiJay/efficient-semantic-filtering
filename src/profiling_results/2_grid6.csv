@@ -1,0 +1,2 @@
+image_path,response,contains_predicate,time_spent_sec,cost_usd
+../Benchmarks/STL10/image_repo/img348.jpg,yes,True,1.5241,0.000157

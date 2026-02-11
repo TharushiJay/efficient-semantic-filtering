@@ -1,0 +1,5 @@
+image_path,response,contains_predicate,time_spent_sec,cost_usd
+../Benchmarks/STL10/image_repo/img221.jpg,no,False,1.3312,2.9e-05
+../Benchmarks/STL10/image_repo/img163.jpg,no,False,1.3315,2.9e-05
+../Benchmarks/STL10/image_repo/img742.jpg,no,False,1.841,0.000157
+../Benchmarks/STL10/image_repo/img431.jpg,no,False,1.8414,2.9e-05

@@ -1,7 +1,7 @@
 """Analysis for Ablation Experiment 1 (random schedule baseline, R-Uniform).
 
 Reads results_<dataset>.csv (written by scripts/run_random_baseline.py) and TACT's selections
-from tact.db, and produces Tables A and B of the plan (ablation-plan.md, Section 1) plus
+from tact.db, and produces Tables A and B of the random-baseline ablation plus
 Figure A. All scores use measured values against the ground truth, never TACT's estimates.
 
 Usage:
@@ -19,7 +19,7 @@ from math import comb
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DB = HERE.parents[1] / "tact-tunable-accuracy-cost-tradeoffs" / "tact.db"
+DB = HERE.parents[2] / "tact.db"
 WEIGHTS = {"Precision": (1, 0, 0), "Recall": (0, 1, 0), "Cost": (0, 0, 1), "Balanced": (0.5, 0.5, 0.2)}
 SCALE_900 = 0.9
 

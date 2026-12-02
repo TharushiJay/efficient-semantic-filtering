@@ -1,6 +1,5 @@
 """Centralized prompt templates + their structured-output schemas. An operator is executed with
-exactly the same prompt it was profiled with (see architecture-plan.md's Execution design
-requirements) — this module is the single place that prompt/schema pairing is defined, so
+exactly the same prompt it was profiled with — this module is the single place that prompt/schema pairing is defined, so
 profiling and execution can never silently drift apart. Structured output (JSON schema) is used
 throughout instead of free-text coordinates parsed with regex, so a malformed or unexpected
 model response can't silently corrupt a result."""

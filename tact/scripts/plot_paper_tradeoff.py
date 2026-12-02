@@ -14,7 +14,7 @@ the same rows as Table "exp-summary" of the paper. Baselines come from baselines
 
     python scripts/plot_paper_tradeoff.py                       # STL-10 and FSC-147
     python scripts/plot_paper_tradeoff.py --datasets stl10 coco fsc147
-    python scripts/plot_paper_tradeoff.py --out ../TACT_paper/TACT_paper1/figures/tradeoff.pdf
+    python scripts/plot_paper_tradeoff.py --out figures/tradeoff.pdf
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = REPO_ROOT / "tact.db"
 BASELINES = REPO_ROOT / "baselines"
-DEFAULT_OUT = REPO_ROOT.parent / "TACT_paper" / "TACT_paper1" / "figures" / "tradeoff.pdf"
+DEFAULT_OUT = REPO_ROOT / "figures" / "tradeoff.pdf"
 
 DATASET_TITLES = {"stl10": "STL-10", "coco": "COCO", "fsc147": "FSC-147"}
 BASELINE_FILES = {

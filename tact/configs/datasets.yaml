@@ -6,8 +6,8 @@ datasets:
     ground_truth_path: data/stl10/ground_truth.csv
     description: >
       STL-10 subset (1000 images, 10 categories: airplane, bird, car, cat, deer,
-      dog, horse, monkey, ship, truck) carried over from efficient-semantic-filtering
-      for TACT experiments.
+      dog, horse, monkey, ship, truck) used in the TACT
+      experiments. Images ship with the repository.
   coco:
     root_path: data/coco
     ground_truth_path: data/coco/ground_truth.csv

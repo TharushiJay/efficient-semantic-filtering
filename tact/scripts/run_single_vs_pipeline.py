@@ -7,7 +7,7 @@ images outside the profiling sample with the normal engine, reusing an existing 
 the same schedule already ran. TACT's own selections were executed earlier and are read from
 tact.db.
 
-Plan: ../ablations/ablation-plan.md, Section 2.
+Paper: Section 9; see README.md, "Reproducing the paper".
 
 Usage:
     python scripts/run_single_vs_pipeline.py --dry-run     # selections + estimated cost only
@@ -41,7 +41,7 @@ from tact.results_log import schedule_label  # noqa: E402
 from _llm_response_cache import CachingLLMClient, llm_response_cache_path  # noqa: E402
 from run_random_baseline import candidate_estimates, profiling_run_for  # noqa: E402
 
-DEFAULT_OUT = REPO_ROOT.parent / "ablations" / "single_vs_pipeline"
+DEFAULT_OUT = REPO_ROOT / "experiments" / "ablations" / "single_vs_pipeline"
 DATASETS = ["stl10", "coco", "fsc147"]
 WEIGHTS = {"P": (1.0, 0.0, 0.0), "R": (0.0, 1.0, 0.0), "C": (0.0, 0.0, 1.0), "B": (0.5, 0.5, 0.2)}
 FIELDS = [

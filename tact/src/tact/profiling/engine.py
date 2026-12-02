@@ -1,8 +1,7 @@
 """Profiles a single operator (embedding or grid-LLM) against a sample of images with known
 labels. Profiling's job ends at "measure FPR/FNR/cost/latency per operator, with a confidence
 interval" -- it does not decide how conservative to be; that decision (using the interval's
-upper bound when estimating a schedule) belongs to schedule optimization (see
-architecture-plan.md's Profiling / module-boundary note).
+upper bound when estimating a schedule) belongs to schedule optimization.
 
 Sample granularity: one FPR/FNR sample per evaluated unit -- one image for grid_size=1, one cell
 for grid_size>1 (a single grid call evaluates grid_size**2 cells, each an independent TP/FP/FN/TN

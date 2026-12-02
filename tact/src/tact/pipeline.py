@@ -217,7 +217,7 @@ def run_execution(
         image_id for image_id, positive in profiling_result.gt_labels.items() if positive
     )
 
-    # profiling_cost_usd/profiling_time_sec: architecture-plan.md specifies these as derived by
+    # profiling_cost_usd/profiling_time_sec: the design derives these by
     # joining execution_runs back to its profiling_run's reference_run + summed operator_profiles
     # at READ time, not re-entered here. That reporting-side join isn't implemented yet in this
     # pass; 0.0 is an honest placeholder, not a silent wrong answer -- reported total cost still

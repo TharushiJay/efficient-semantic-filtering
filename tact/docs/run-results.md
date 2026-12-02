@@ -9,7 +9,7 @@ since those came from the earlier profiling run. A new phrase is added. STL-10 s
 phrase alone. Another dataset prefixes it (`coco: a dog`) so the same words do not replace
 an STL-10 row.
 
-The Q1 rows are the airplane run already written up in `results-analysis.md`. That profiling
+The first STL-10 Q1 rows are an early airplane run. That profiling
 time is summed call latency, because wall-clock time was not stored for it. Rows added after
 those use wall-clock seconds.
 

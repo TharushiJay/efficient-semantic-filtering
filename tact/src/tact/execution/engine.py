@@ -291,8 +291,8 @@ def execute_schedule(
     max_workers: int = LLM_MAX_WORKERS,
 ) -> ExecutionResult:
     """`trusted_positive_ids` are profiling-sample images the reference model already labeled
-    positive -- folded into the final result rather than re-run through the schedule, per the
-    locked "profiling sample = free wins" decision (see architecture-plan.md's Context). Only
+    positive -- folded into the final result rather than re-run through the schedule, since
+    their labels were already paid for during profiling. Only
     folded in when `included_profiling_sample` is True; the flag and the
     n_from_schedule/n_from_trusted_profiling_labels split are always reported regardless, so this
     is never a silent merge. `real_positive_ids` is real ground truth for this predicate; when

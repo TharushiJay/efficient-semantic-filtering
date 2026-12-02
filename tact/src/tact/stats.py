@@ -20,8 +20,7 @@ def hoeffding_ci_for_rates(
 ) -> HoeffdingCI | None:
     """rates is a sequence of per-observation 0/1 outcomes -- one sample per LLM invocation
     (or, for a grid call, per cell within it), for both 1x1 and grid operators alike, not an
-    operator-type-dependent batching rule (see architecture-plan.md's Profiling design
-    requirements). Returns None when there are no samples at all (e.g. a profiling sample with
+    operator-type-dependent batching rule. Returns None when there are no samples at all (e.g. a profiling sample with
     zero negatives has no FPR samples to bound) -- the caller stores this as NULL, not as a
     fabricated zero-width interval."""
     n = len(rates)

@@ -5,7 +5,7 @@ replacement) from the same candidate space the optimizer ranks, and executes the
 normal engine on the images outside the profiling sample. Only the selection step differs from
 TACT: profiling run, operators, embedding cutoffs, execution, and result assembly are the same.
 
-Plan: ../ablations/ablation-plan.md, Section 1.
+Paper: Section 9; see README.md, "Reproducing the paper".
 
 Usage:
     python scripts/run_random_baseline.py --dataset coco --k 10 --dry-run   # draws + estimates only
@@ -46,7 +46,7 @@ from tact.results_log import schedule_label  # noqa: E402
 
 from _llm_response_cache import CachingLLMClient, llm_response_cache_path  # noqa: E402
 
-DEFAULT_OUT = REPO_ROOT.parent / "ablations" / "random_baseline"
+DEFAULT_OUT = REPO_ROOT / "experiments" / "ablations" / "random_baseline"
 SEED_BASE = 1000
 FIELDS = [
     "dataset", "query", "predicate", "profiling_run_id", "seed", "draw_idx", "schedule_key",

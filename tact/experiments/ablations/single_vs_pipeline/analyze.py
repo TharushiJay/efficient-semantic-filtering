@@ -2,7 +2,7 @@
 
 Reads selections.csv (written by scripts/run_single_vs_pipeline.py) and produces Table C
 (pipeline usage), Table D (pipeline vs. best single operator, measured), and Figure C.
-Plan: ../ablation-plan.md, Section 2.
+Paper: Section 9; see README.md, "Reproducing the paper".
 
 Usage:
     python analyze.py

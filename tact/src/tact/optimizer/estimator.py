@@ -1,6 +1,6 @@
 """Pure AND/OR propagation math: given two profiled operators' measured FPR/FNR (always the
-conservative upper bound -- this is the one place in the optimizer that decision is made, see
-architecture-plan.md's Profiling module-boundary note), estimates a candidate schedule's
+conservative upper bound -- this is the one place in the optimizer that decision is made),
+estimates a candidate schedule's
 precision/recall/cost extrapolated to the full dataset.
 
 Execution order is decided by cost, not by which profile was passed as op_a vs op_b: whichever

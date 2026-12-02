@@ -10,7 +10,7 @@ sample, and breaks the gap down by recomputing the estimate step by step:
     E2  point estimates, ground-truth labels on the sample       (removes reference-label noise)
 
 Optional group: the Experiment 1 random draws (COCO), as schedules the optimizer did not pick.
-Plan: ../ablation-plan.md, Section 3.
+Paper: Section 9; see README.md, "Reproducing the paper".
 
 Usage:
     python analyze.py
@@ -27,8 +27,9 @@ from dataclasses import replace
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[1] / "tact-tunable-accuracy-cost-tradeoffs"
+REPO = HERE.parents[2]
 sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(REPO / "src"))
 
 from scipy.stats import spearmanr  # noqa: E402
 

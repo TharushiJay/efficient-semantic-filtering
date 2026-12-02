@@ -8,8 +8,8 @@ Each dataset gets its own file under `docs/queries/` (`stl10.md`, then one per a
 dataset), since query design is dataset-specific — category sets, prevalence, and what's
 visually confusable all differ per dataset. This file is the template for that convention.
 
-`positive_categories` is written as the JSON list the `predicates` table (see
-`architecture-plan.md`'s SQLite schema) expects directly — every query here resolves to a plain
+`positive_categories` is written as the JSON list the `predicates` table in
+`tact.db` expects directly — every query here resolves to a plain
 set-membership predicate over STL-10's existing category labels, no new scoping mechanism
 required. Prevalence is against the full 1,000-image dataset. Category counts (from
 `ground_truth.csv`): airplane=101, bird=93, car=99, cat=104, deer=105, dog=96, horse=102,

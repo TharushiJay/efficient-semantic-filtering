@@ -37,6 +37,7 @@ baselines/thalamusdb/*.duckdb
 # Data / large artifacts
 *.log
 data/**/*.jpg
+!data/stl10/*.jpg
 data/**/*.png
 /datasets/
 outputs/

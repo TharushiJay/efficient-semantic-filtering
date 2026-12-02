@@ -43,8 +43,7 @@ def sample_for_profiling(
 ) -> list[ImageRecord]:
     """Uniform random sample, sized by percentage of the full catalog. Stratified sampling
     (biased toward the predicted decision boundary and a spread of high/low scores) is a
-    documented future improvement, not required for the initial build -- see
-    architecture-plan.md's Future Improvements."""
+    possible future improvement."""
     rng = random.Random(seed)
     n = max(1, round(len(records) * percent / 100))
     return rng.sample(records, min(n, len(records)))

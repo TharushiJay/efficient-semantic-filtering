@@ -1,5 +1,5 @@
 """SQLite bootstrap: DDL, WAL pragma, connection helper. One file, no ORM — the schema is small
-and fixed (see docs/architecture-plan.md for the full design rationale); hand-written SQL keeps
+and fixed; hand-written SQL keeps
 persistence/repository.py the single auditable read/write surface every other module goes
 through. Binary artifacts (grid .jpg composites, CLIP .pt tensors) stay on disk in a run-scoped
 directory tree referenced by path columns here; SQLite holds only structured/tabular data."""

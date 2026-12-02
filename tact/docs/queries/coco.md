@@ -36,4 +36,4 @@ On multi-label images, negation uses "X and no Y" so the prompt matches the posi
 | 8 | "an animal and no person" | any animal present, and `person` absent | 130 / 1000 (13.0%) |
 | 9 | "no person" | `person` absent | 459 / 1000 (45.9%) |
 
-Rebuild with `python scripts/build_coco_subset.py`.
+Fetch the images with `python scripts/prepare_data.py coco`.

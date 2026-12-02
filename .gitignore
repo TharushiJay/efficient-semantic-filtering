@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Leftover files from the notebook prototype (see tag prototype-v0); never commit them on main
+/baseline/
+/Benchmarks/
+/src/
+/data/
+/scanop/
+/*.md
+!/README.md
+/*.ipynb
+/introducedq
+/tatusqgiq

@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "modalities": ["text", "image"],
+      "priority": 10,
+      "kwargs": {
+        "filter": {"model": "gpt-4.1-mini"},
+        "join": {"model": "gpt-4.1-mini"}
+      }
+    }
+  ]
+}

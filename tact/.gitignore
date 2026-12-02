@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.Python
+build/
+dist/
+*.so
+
+# Virtual environments
+.venv/
+.venv-thalamus/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Test / package artifacts
+.pytest_cache/
+tact.db-wal
+tact.db-shm
+baselines/thalamusdb/*.duckdb
+
+# Data / large artifacts
+*.log
+data/**/*.jpg
+data/**/*.png
+/datasets/
+outputs/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.h5
+
+# Local caches (LLM responses, CLIP embeddings, reference labels); regenerated on demand
+cache/

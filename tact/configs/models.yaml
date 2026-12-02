@@ -1,0 +1,24 @@
+# Per-model pricing ($ / 1M tokens) and capability flags, as data rather than code branches.
+# llm/cost.py's compute_cost() raises UnknownModelError for any model not listed here —
+# it never silently treats an unrecognized model as free (the bug this fixes: the prior
+# implementation's cost function returned the literal string "Add token price for model" on a
+# miss, and callers coerced that to $0.0).
+models:
+  gpt-5.6-luna:
+    input_price_per_1m: 0.20
+    output_price_per_1m: 1.20
+  gpt-5-mini:
+    input_price_per_1m: 0.25
+    output_price_per_1m: 2.00
+  gpt-5-nano:
+    input_price_per_1m: 0.05
+    output_price_per_1m: 0.40
+  gpt-4.1-mini:
+    input_price_per_1m: 0.40
+    output_price_per_1m: 1.60
+  gpt-4o-mini:
+    input_price_per_1m: 0.15
+    output_price_per_1m: 0.60
+  gpt-4.1-nano:
+    input_price_per_1m: 0.10
+    output_price_per_1m: 0.40

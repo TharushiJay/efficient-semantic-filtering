@@ -1,0 +1,103 @@
+Q1 'a dog': run 4, 450 candidates, seed 1001
+Q2 'a car': run 16, 450 candidates, seed 1002
+Q3 'a pizza': run 17, 450 candidates, seed 1003
+Q4 'a cat or a dog': run 5, 450 candidates, seed 1004
+Q5 'a car or a truck': run 18, 450 candidates, seed 1005
+Q6 'a dining table or a sports ball': run 19, 450 candidates, seed 1006
+Q7 'a vehicle and no motorcycle': run 6, 450 candidates, seed 1007
+Q8 'an animal and no person': run 20, 450 candidates, seed 1008
+Q9 'no person': run 21, 450 candidates, seed 1009
+
+90 draws; total estimated execution cost $5.93 (900 images each)
+Q1 draw 0: gpt-4.1-mini@3x3 AND gpt-4o-mini@5x5                         P=0.562 R=0.265 F1=0.360 $0.0127 7s
+Q1 draw 1: embedding@p1 AND gpt-4.1-mini@5x5                            P=0.875 R=0.412 F1=0.560 $0.0019 1s
+Q1 draw 2: gpt-4o-mini@2x2 AND gpt-4o-mini@3x3                          P=0.609 R=0.412 F1=0.491 $0.0505 7s
+Q1 draw 3: embedding@p30 OR gpt-4.1-mini@4x4                            P=0.099 R=0.941 F1=0.180 $0.0060 2s
+Q1 draw 4: gpt-4o-mini@4x4 (x2 OR)                                      P=0.177 R=0.500 F1=0.262 $0.0506 8s
+Q1 draw 5: embedding@p20 AND gpt-4o-mini@2x2                            P=0.571 R=0.588 F1=0.580 $0.0200 3s
+Q1 draw 6: embedding@p90 OR gpt-4.1-mini@1x1                            P=0.041 R=1.000 F1=0.078 $0.0153 3s
+Q1 draw 7: embedding@p5 AND gpt-4o-mini@2x2                             P=0.731 R=0.559 F1=0.633 $0.0075 1s
+Q1 draw 8: gpt-4.1-mini@3x3 (x2 AND)                                    P=0.348 R=0.471 F1=0.400 $0.0228 9s
+Q1 draw 9: embedding@p2 OR gpt-4.1-mini@5x5                             P=0.368 R=0.735 F1=0.490 $0.0075 2s
+Q2 draw 0: embedding@p80 OR gpt-4o-mini@2x2                             P=0.144 R=0.927 F1=0.250 $0.0248 3s
+Q2 draw 1: embedding@p95 AND gpt-4o-mini@5x5                            P=0.256 R=0.202 F1=0.226 $0.0156 3s
+Q2 draw 2: embedding@p60 AND gpt-4.1-mini@3x3                           P=0.528 R=0.349 F1=0.420 $0.0067 3s
+Q2 draw 3: embedding@p3 AND gpt-4o-mini@4x4                             P=0.792 R=0.174 F1=0.286 $0.0013 1s
+Q2 draw 4: embedding@p2 AND gpt-4o-mini@5x5                             P=0.750 R=0.138 F1=0.233 $0.0009 1s
+Q2 draw 5: embedding@p2 AND gpt-4.1-mini@2x2                            P=0.720 R=0.165 F1=0.269 $0.0007 1s
+Q2 draw 6: embedding@p40 OR gpt-4o-mini@3x3                             P=0.207 R=0.817 F1=0.331 $0.0266 3s
+Q2 draw 7: embedding@p70 OR gpt-4o-mini@3x3                             P=0.160 R=0.890 F1=0.272 $0.0169 3s
+Q2 draw 8: embedding@p2 AND gpt-4o-mini@1x1                             P=0.781 R=0.229 F1=0.355 $0.0131 2s
+Q2 draw 9: embedding@p3 (x2 OR)                                         P=0.526 R=0.275 F1=0.361 $0.0000 0s
+Q3 draw 0: embedding@p80 AND gpt-4o-mini@1x1                            P=0.968 R=0.833 F1=0.896 $0.3131 33s
+Q3 draw 1: embedding@p90 OR gpt-4.1-mini@2x2                            P=0.044 R=1.000 F1=0.085 $0.0018 61s
+Q3 draw 2: embedding@p50 OR gpt-4o-mini@3x3                             P=0.064 R=0.972 F1=0.120 $0.0177 3s
+Q3 draw 3: embedding@p3 AND gpt-4o-mini@4x4                             P=0.812 R=0.361 F1=0.500 $0.0013 1s
+Q3 draw 4: gpt-4o-mini@1x1 (x2 OR)                                      P=0.968 R=0.833 F1=0.896 $0.7871 98s
+Q3 draw 5: embedding@p70 AND gpt-4o-mini@3x3                            P=0.553 R=0.722 F1=0.627 $0.0333 6s
+Q3 draw 6: embedding@p60 OR gpt-4o-mini@4x4                             P=0.057 R=0.972 F1=0.107 $0.0084 2s
+Q3 draw 7: embedding@p90 AND gpt-4.1-mini@2x2                           P=0.380 R=0.750 F1=0.505 $0.0163 7s
+Q3 draw 8: embedding@p70 AND gpt-4.1-mini@1x1                           P=0.944 R=0.944 F1=0.944 $0.1428 90s
+Q3 draw 9: embedding@p5 OR gpt-4.1-mini@4x4                             P=0.388 R=0.861 F1=0.534 $0.0084 3s
+Q4 draw 0: embedding@p60 AND gpt-4.1-mini@3x3                           P=0.471 R=0.706 F1=0.565 $0.0075 3s
+Q4 draw 1: embedding@p20 OR gpt-4o-mini@1x1                             P=0.330 R=0.956 F1=0.491 $0.3125 74s
+Q4 draw 2: gpt-4o-mini@1x1 OR gpt-4o-mini@5x5                           P=0.530 R=0.897 F1=0.667 $0.3798 41s
+Q4 draw 3: embedding@p95 OR gpt-4.1-mini@5x5                            P=0.078 R=1.000 F1=0.145 $0.0004 1s
+Q4 draw 4: embedding@p90 AND gpt-4.1-mini@2x2                           P=0.392 R=0.721 F1=0.508 $0.0168 7s
+Q4 draw 5: gpt-4o-mini@1x1 AND gpt-4.1-mini@3x3                         P=0.936 R=0.647 F1=0.765 $0.0558 9s
+Q4 draw 6: gpt-4.1-mini@1x1 OR gpt-4.1-mini@3x3                         P=0.479 R=0.985 F1=0.644 $0.1810 65s
+Q4 draw 7: embedding@p80 AND gpt-4o-mini@4x4                            P=0.468 R=0.544 F1=0.503 $0.0213 3s
+Q4 draw 8: embedding@p70 (x2 OR)                                        P=0.098 R=0.985 F1=0.178 $0.0000 0s
+Q4 draw 9: embedding@p30 OR gpt-4o-mini@1x1                             P=0.215 R=0.956 F1=0.350 $0.2666 27s
+Q5 draw 0: embedding@p70 OR gpt-4o-mini@3x3                             P=0.185 R=0.905 F1=0.307 $0.0151 2s
+Q5 draw 1: gpt-4.1-mini@3x3 AND gpt-4.1-mini@4x4                        P=0.632 R=0.286 F1=0.393 $0.0104 4s
+Q5 draw 2: embedding@p5 OR gpt-4.1-mini@3x3                             P=0.463 R=0.595 F1=0.521 $0.0109 4s
+Q5 draw 3: embedding@p90 AND gpt-4o-mini@1x1                            P=0.967 R=0.460 F1=0.624 $0.3383 36s
+Q5 draw 4: embedding@p60                                                P=0.201 R=0.873 F1=0.327 $0.0000 0s
+Q5 draw 5: gpt-4o-mini@5x5 OR gpt-4.1-mini@5x5                          P=0.428 R=0.468 F1=0.447 $0.0226 6s
+Q5 draw 6: embedding@p90 OR gpt-4o-mini@5x5                             P=0.154 R=0.968 F1=0.266 $0.0027 2s
+Q5 draw 7: embedding@p70 (x2 OR)                                        P=0.186 R=0.897 F1=0.308 $0.0000 0s
+Q5 draw 8: embedding@p4 AND gpt-4o-mini@3x3                             P=0.806 R=0.198 F1=0.318 $0.0031 1s
+Q5 draw 9: embedding@p50 OR gpt-4.1-mini@3x3                            P=0.223 R=0.865 F1=0.355 $0.0057 2s
+Q6 draw 0: embedding@p50 AND gpt-4.1-mini@5x5                           P=0.506 R=0.305 F1=0.381 $0.0032 1s
+Q6 draw 1: embedding@p1 AND gpt-4.1-mini@4x4                            P=0.619 R=0.099 F1=0.171 $0.0016 2s
+Q6 draw 2: embedding@p3 OR gpt-4o-mini@1x1                              P=0.639 R=0.527 F1=0.577 $0.3868 58s
+Q6 draw 3: embedding@p60 OR gpt-4.1-mini@4x4                            P=0.242 R=0.893 F1=0.380 $0.0048 2s
+Q6 draw 4: embedding@p10 AND gpt-4o-mini@3x3                            P=0.676 R=0.176 F1=0.279 $0.0040 1s
+Q6 draw 5: embedding@p3                                                 P=0.485 R=0.122 F1=0.195 $0.0000 0s
+Q6 draw 6: embedding@p95 AND gpt-4.1-mini@1x1                           P=0.613 R=0.763 F1=0.680 $0.1853 53s
+Q6 draw 7: embedding@p4 OR gpt-4o-mini@4x4                              P=0.362 R=0.481 F1=0.413 $0.0245 4s
+Q6 draw 8: gpt-4.1-mini@1x1 AND gpt-4o-mini@4x4                         P=0.685 R=0.382 F1=0.490 $0.0529 10s
+Q6 draw 9: embedding@p10                                                P=0.449 R=0.305 F1=0.364 $0.0000 0s
+Q7 draw 0: gpt-4o-mini@4x4 OR gpt-4.1-mini@4x4                          P=0.481 R=0.648 F1=0.552 $0.0316 7s
+Q7 draw 1: embedding@p10 OR gpt-4o-mini@3x3                             P=0.529 R=0.634 F1=0.577 $0.0405 5s
+Q7 draw 2: gpt-4.1-mini@3x3 OR gpt-4o-mini@4x4                          P=0.508 R=0.746 F1=0.605 $0.0331 8s
+Q7 draw 3: gpt-4.1-mini@4x4 AND gpt-4o-mini@5x5                         P=0.787 R=0.174 F1=0.285 $0.0115 5s
+Q7 draw 4: embedding@p95 AND gpt-4o-mini@5x5                            P=0.436 R=0.319 F1=0.369 $0.0157 3s
+Q7 draw 5: embedding@p30 AND gpt-4.1-mini@3x3                           P=0.862 R=0.380 F1=0.528 $0.0036 2s
+Q7 draw 6: embedding@p4 OR gpt-4o-mini@1x1                              P=0.819 R=0.826 F1=0.822 $0.3764 40s
+Q7 draw 7: gpt-4.1-mini@2x2 OR gpt-4o-mini@3x3                          P=0.477 R=0.728 F1=0.576 $0.0554 13s
+Q7 draw 8: gpt-4o-mini@1x1 OR gpt-4.1-mini@5x5                          P=0.852 R=0.812 F1=0.832 $0.3621 41s
+Q7 draw 9: gpt-4o-mini@3x3                                              P=0.578 R=0.502 F1=0.538 $0.0445 9s
+Q8 draw 0: embedding@p80 OR gpt-4o-mini@2x2                             P=0.169 R=1.000 F1=0.289 $0.0164 2s
+Q8 draw 1: embedding@p60 OR gpt-4.1-mini@4x4                            P=0.216 R=0.992 F1=0.354 $0.0033 2s
+Q8 draw 2: embedding@p50 AND gpt-4o-mini@3x3                            P=0.671 R=0.723 F1=0.696 $0.0254 4s
+Q8 draw 3: embedding@p1 OR gpt-4o-mini@5x5                              P=0.451 R=0.492 F1=0.471 $0.0161 4s
+Q8 draw 4: gpt-4o-mini@1x1 OR gpt-4o-mini@2x2                           P=0.573 R=1.000 F1=0.728 $0.4198 82s
+Q8 draw 5: gpt-4o-mini@2x2 AND gpt-4.1-mini@5x5                         P=0.918 R=0.600 F1=0.726 $0.0210 5s
+Q8 draw 6: embedding@p20 AND gpt-4o-mini@5x5                            P=0.750 R=0.415 F1=0.535 $0.0036 3s
+Q8 draw 7: embedding@p1 AND gpt-4o-mini@2x2                             P=0.952 R=0.154 F1=0.265 $0.0013 1s
+Q8 draw 8: gpt-4.1-mini@1x1 AND gpt-4.1-mini@5x5                        P=0.968 R=0.708 F1=0.818 $0.0329 8s
+Q8 draw 9: gpt-4o-mini@1x1 OR gpt-4o-mini@3x3                           P=0.504 R=1.000 F1=0.670 $0.3636 61s
+Q9 draw 0: embedding@p30 AND gpt-4o-mini@4x4                            P=0.632 R=0.278 F1=0.386 $0.0082 3s
+Q9 draw 1: embedding@p10 AND gpt-4o-mini@3x3                            P=0.783 R=0.197 F1=0.315 $0.0072 2s
+Q9 draw 2: embedding@p70 OR gpt-4o-mini@4x4                             P=0.517 R=0.934 F1=0.666 $0.0082 2s
+Q9 draw 3: embedding@p1 OR gpt-4o-mini@4x4                              P=0.580 R=0.742 F1=0.651 $0.0254 4s
+Q9 draw 4: gpt-4.1-mini@2x2 OR gpt-4.1-mini@3x3                         P=0.606 R=0.987 F1=0.751 $0.0195 8s
+Q9 draw 5: embedding@p80 OR gpt-4.1-mini@3x3                            P=0.522 R=0.991 F1=0.684 $0.0028 2s
+Q9 draw 6: embedding@p70 OR gpt-4.1-mini@2x2                            P=0.544 R=0.967 F1=0.696 $0.0059 3s
+Q9 draw 7: gpt-4o-mini@4x4 (x2 OR)                                      P=0.568 R=0.821 F1=0.671 $0.0517 10s
+Q9 draw 8: gpt-4o-mini@5x5 OR gpt-4.1-mini@5x5                          P=0.575 R=0.985 F1=0.726 $0.0147 6s
+Q9 draw 9: embedding@p30 AND gpt-4.1-mini@1x1                           P=0.812 R=0.208 F1=0.331 $0.0600 12s
+
+Wrote experiments/ablations/random_baseline/results_coco.csv

@@ -1,0 +1,22 @@
+# Dataset registry: name, root_path, optional ground-truth file/categories.
+# Paths are resolved relative to the repo root (see config.py), not the caller's cwd.
+datasets:
+  stl10:
+    root_path: data/stl10
+    ground_truth_path: data/stl10/ground_truth.csv
+    description: >
+      STL-10 subset (1000 images, 10 categories: airplane, bird, car, cat, deer,
+      dog, horse, monkey, ship, truck) carried over from efficient-semantic-filtering
+      for TACT experiments.
+  coco:
+    root_path: data/coco
+    ground_truth_path: data/coco/ground_truth.csv
+    description: >
+      COCO val2017 1000-image subset. Multi-label categories in labels.csv; per-query
+      0/1 columns q1–q9 in ground_truth.csv (see docs/queries/coco.md).
+  fsc147:
+    root_path: data/fsc147
+    ground_truth_path: data/fsc147/ground_truth.csv
+    description: >
+      FSC147 1000-image stratified subset. class + gt_count in labels.csv; per-query
+      0/1 columns q1–q9 in ground_truth.csv (see docs/queries/fsc147.md).

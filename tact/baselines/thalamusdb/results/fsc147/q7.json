@@ -1,0 +1,27 @@
+{
+  "baseline": "thalamusdb",
+  "dataset": "fsc147",
+  "query": 7,
+  "predicate": "birds that are not geese",
+  "model": "gpt-4.1-mini",
+  "n_images": 1000,
+  "n_kept": 8,
+  "n_unprocessed": 0,
+  "precision": 0.875,
+  "recall": 0.06862745098039216,
+  "f1": 0.1272727272727273,
+  "cost_usd": 0.1538616,
+  "prompt_tokens": 372106,
+  "completion_tokens": 3137,
+  "time_sec": 63.762,
+  "kept_ids": [
+    "4580.jpg",
+    "4376.jpg",
+    "5000.jpg",
+    "6149.jpg",
+    "590.jpg",
+    "762.jpg",
+    "4581.jpg",
+    "424.jpg"
+  ]
+}

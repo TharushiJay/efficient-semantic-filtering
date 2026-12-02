@@ -1,0 +1,108 @@
+stl10: ranked 9 queries
+coco: ranked 9 queries
+fsc147: ranked 9 queries
+
+108 selections, 77 pipelines (71%); ranker agrees with stored selection on 104/108
+50 distinct single-operator schedules to execute, estimated $5.02
+  coco Q1: embedding@p80  est $0.000
+  coco Q1: gpt-4o-mini@1x1  est $0.394
+  coco Q2: embedding@p90  est $0.000
+  coco Q2: gpt-4.1-mini@1x1  est $0.184
+  coco Q2: gpt-4o-mini@1x1  est $0.394
+  coco Q3: embedding@p80  est $0.000
+  coco Q3: gpt-4.1-mini@1x1  est $0.184
+  coco Q4: embedding@p80  est $0.000
+  coco Q4: gpt-4o-mini@1x1  est $0.394
+  coco Q5: embedding@p80  est $0.000
+  coco Q5: gpt-4.1-mini@1x1  est $0.185
+  coco Q6: embedding@p80  est $0.000
+  coco Q6: gpt-4.1-mini@1x1  est $0.186
+  coco Q7: embedding@p60  est $0.000
+  coco Q7: embedding@p90  est $0.000
+  coco Q7: gpt-4.1-mini@1x1  est $0.185
+  coco Q8: embedding@p50  est $0.000
+  coco Q8: gpt-4.1-mini@1x1  est $0.185
+  coco Q9: gpt-4o-mini@1x1  est $0.394
+  coco Q9: gpt-4.1-mini@3x3  est $0.013
+  coco Q9: gpt-4.1-mini@4x4  est $0.010
+  fsc147 Q2: embedding@p10  est $0.000
+  fsc147 Q3: gpt-4o-mini@2x2  est $0.100
+  fsc147 Q4: embedding@p80  est $0.000
+  fsc147 Q5: gpt-4.1-mini@1x1  est $0.145
+  fsc147 Q6: embedding@p90  est $0.000
+  fsc147 Q6: gpt-4.1-mini@1x1  est $0.146
+  fsc147 Q7: embedding@p90  est $0.000
+  fsc147 Q7: gpt-4.1-mini@1x1  est $0.146
+  fsc147 Q9: gpt-4o-mini@1x1  est $0.394
+  fsc147 Q9: gpt-4.1-mini@4x4  est $0.011
+  stl10 Q1: embedding@p60  est $0.000
+  stl10 Q1: gpt-4.1-mini@5x5  est $0.008
+  stl10 Q2: embedding@p70  est $0.000
+  stl10 Q2: embedding@p95  est $0.000
+  stl10 Q2: gpt-4o-mini@2x2  est $0.100
+  stl10 Q4: embedding@p50  est $0.000
+  stl10 Q4: embedding@p90  est $0.000
+  stl10 Q5: embedding@p50  est $0.000
+  stl10 Q5: gpt-4.1-mini@1x1  est $0.036
+  stl10 Q5: gpt-4o-mini@1x1  est $0.394
+  stl10 Q6: embedding@p30  est $0.000
+  stl10 Q6: gpt-4.1-mini@4x4  est $0.009
+  stl10 Q7: embedding@p80  est $0.000
+  stl10 Q7: gpt-4.1-mini@2x2  est $0.019
+  stl10 Q8: embedding@p90  est $0.000
+  stl10 Q8: gpt-4o-mini@1x1  est $0.394
+  stl10 Q8: gpt-4.1-mini@4x4  est $0.010
+  stl10 Q9: gpt-4o-mini@1x1  est $0.394
+  stl10 Q9: gpt-4.1-mini@5x5  est $0.010
+coco Q1: embedding@p80                  P=0.044 R=1.000 F1=0.085 $0.0000 0s
+coco Q1: gpt-4o-mini@1x1                P=0.909 R=0.882 F1=0.896 $0.3935 40s
+coco Q2: embedding@p90                  P=0.133 R=0.972 F1=0.234 $0.0000 0s
+coco Q2: gpt-4.1-mini@1x1               P=0.880 R=0.670 F1=0.760 $0.1915 147s
+coco Q2: gpt-4o-mini@1x1                P=0.768 R=0.578 F1=0.660 $0.3935 41s
+coco Q3: embedding@p80                  P=0.049 R=0.972 F1=0.093 $0.0000 0s
+coco Q3: gpt-4.1-mini@1x1               P=0.943 R=0.917 F1=0.930 $0.1915 96s
+coco Q4: embedding@p80                  P=0.088 R=1.000 F1=0.161 $0.0000 0s
+coco Q4: gpt-4o-mini@1x1                P=0.955 R=0.926 F1=0.940 $0.3939 45s
+coco Q5: embedding@p80                  P=0.166 R=0.952 F1=0.282 $0.0000 0s
+coco Q5: gpt-4.1-mini@1x1               P=0.923 R=0.571 F1=0.706 $0.1926 131s
+coco Q6: embedding@p80                  P=0.173 R=0.969 F1=0.294 $0.0000 0s
+coco Q6: gpt-4.1-mini@1x1               P=0.588 R=0.740 F1=0.655 $0.1933 143s
+coco Q7: embedding@p60                  P=0.367 R=0.878 F1=0.517 $0.0000 0s
+coco Q7: embedding@p90                  P=0.248 R=0.981 F1=0.396 $0.0000 0s
+coco Q7: gpt-4.1-mini@1x1               P=0.924 R=0.737 F1=0.820 $0.1926 80s
+coco Q8: embedding@p50                  P=0.246 R=0.992 F1=0.394 $0.0000 0s
+coco Q8: gpt-4.1-mini@1x1               P=0.933 R=0.962 F1=0.947 $0.1926 38s
+coco Q9: gpt-4o-mini@1x1                P=0.796 R=0.939 F1=0.861 $0.3935 43s
+coco Q9: gpt-4.1-mini@3x3               P=0.664 R=0.904 F1=0.766 $0.0130 62s
+coco Q9: gpt-4.1-mini@4x4               P=0.683 R=0.956 F1=0.797 $0.0108 4s
+fsc147 Q2: embedding@p10                  P=0.248 R=0.966 F1=0.394 $0.0000 0s
+fsc147 Q3: gpt-4o-mini@2x2                P=0.538 R=0.800 F1=0.644 $0.0997 11s
+fsc147 Q4: embedding@p80                  P=0.088 R=1.000 F1=0.162 $0.0000 0s
+fsc147 Q5: gpt-4.1-mini@1x1               P=0.862 R=1.000 F1=0.926 $0.1459 100s
+fsc147 Q6: embedding@p90                  P=0.115 R=0.990 F1=0.206 $0.0000 0s
+fsc147 Q6: gpt-4.1-mini@1x1               P=0.356 R=1.000 F1=0.525 $0.1463 37s
+fsc147 Q7: embedding@p90                  P=0.123 R=1.000 F1=0.220 $0.0000 0s
+fsc147 Q7: gpt-4.1-mini@1x1               P=0.839 R=0.765 F1=0.800 $0.1470 115s
+fsc147 Q9: gpt-4o-mini@1x1                P=0.998 R=0.998 F1=0.998 $0.3935 50s
+fsc147 Q9: gpt-4.1-mini@4x4               P=0.986 R=0.935 F1=0.960 $0.0112 4s
+stl10 Q1: embedding@p60                  P=0.174 R=1.000 F1=0.297 $0.0000 0s
+stl10 Q1: gpt-4.1-mini@5x5               P=0.957 R=0.891 F1=0.923 $0.0079 2s
+stl10 Q2: embedding@p70                  P=0.148 R=1.000 F1=0.259 $0.0000 0s
+stl10 Q2: embedding@p95                  P=0.120 R=1.000 F1=0.215 $0.0000 0s
+stl10 Q2: gpt-4o-mini@2x2                P=0.845 R=0.961 F1=0.899 $0.0997 11s
+stl10 Q4: embedding@p50                  P=0.362 R=1.000 F1=0.531 $0.0000 0s
+stl10 Q4: embedding@p90                  P=0.231 R=1.000 F1=0.376 $0.0000 0s
+stl10 Q5: embedding@p50                  P=0.401 R=1.000 F1=0.573 $0.0000 0s
+stl10 Q5: gpt-4.1-mini@1x1               P=0.685 R=0.959 F1=0.799 $0.0356 129s
+stl10 Q5: gpt-4o-mini@1x1                P=0.985 R=0.990 F1=0.987 $0.3939 43s
+stl10 Q6: embedding@p30                  P=0.741 R=1.000 F1=0.851 $0.0000 0s
+stl10 Q6: gpt-4.1-mini@4x4               P=0.901 R=0.915 F1=0.908 $0.0095 3s
+stl10 Q7: embedding@p80                  P=0.394 R=0.993 F1=0.565 $0.0000 0s
+stl10 Q7: gpt-4.1-mini@2x2               P=0.790 R=0.906 F1=0.844 $0.0190 9s
+stl10 Q8: embedding@p90                  P=0.559 R=1.000 F1=0.717 $0.0000 0s
+stl10 Q8: gpt-4o-mini@1x1                P=0.982 R=1.000 F1=0.991 $0.3942 43s
+stl10 Q8: gpt-4.1-mini@4x4               P=0.939 R=0.879 F1=0.908 $0.0104 4s
+stl10 Q9: gpt-4o-mini@1x1                P=1.000 R=1.000 F1=1.000 $0.3937 75s
+stl10 Q9: gpt-4.1-mini@5x5               P=0.987 R=0.934 F1=0.960 $0.0101 3s
+
+Wrote experiments/ablations/single_vs_pipeline/selections.csv
